@@ -1,0 +1,20 @@
+﻿# Secrets
+src/secrets.h
+
+# Build folders
+.pio/
+build/
+
+# Flutter
+contador_app/.dart_tool/
+contador_app/build/
+contador_app/.flutter-plugins
+contador_app/.flutter-plugins-dependencies
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
